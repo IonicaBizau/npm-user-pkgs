@@ -26,23 +26,22 @@ const userPackages = require("npm-user-pkgs");
 userPackages("ionicabizau", (err, res) => {
     console.log(err || res);
 });
-// [ { name: '3abn',
-//     description: 'A 3ABN radio client in the terminal.',
-//     homepage: 'https://github.com/IonicaBizau/3abn#readme',
-//     bugs:
-//      { email: null,
-//        url: 'https://github.com/IonicaBizau/3abn/issues' },
-//     version: '2.1.3',
-//     versions: {},
-//     'dist-tags': {},
-//     access: 'public',
-//     permissions: 'write' },
+// [ { name: 'anser',
+//     keywords: [ 'ansi', 'html' ],
+//     version: '2.4.0',
+//     description: 'A low level parser for ANSI sequences.',
+//     publisher: { username: 'ionicabizau', ... },
+//     maintainers: [ { username: 'ionicabizau', ... } ],
+//     license: 'MIT',
+//     date: '...',
+//     links: { homepage: '...', repository: '...', bugs: '...', npm: '...' } },
 //   ... ]
 ```
 
 ## :memo: Documentation
 
-### `npmUserPkgs(username, cb)`
+### `npmUserPkgs(username, cb)` <sup><small><kbd>function</kbd></small></sup>
+
 Fetch the packages created by the specified user.
 
 #### Params
